@@ -174,6 +174,15 @@ accent never needs a brighter variant.
 
 ## COSMIC Desktop
 
+**Theme pack (COSMIC 1.12 or later):** download
+[Brass.zip](https://github.com/atraxsrc/cosmic-brass-theme/releases/latest/download/Brass.zip),
+then Settings → Desktop → Appearance → **Import** and pick it. One file
+sets the theme, wallpaper and fonts, and adds Brass to the Dark themes there.
+Icons still come from `./icons/install.sh` (see Icons below), and the
+terminals, apps and cursor from their own sections.
+
+Without the pack:
+
 Settings → Desktop → Appearance → **Dark** → **Import** → `cosmic/Brass.ron`
 
 Or from a terminal in this folder, which takes the whole file:
